@@ -1,7 +1,11 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
+import ThePointCloudViewer from './components/ThePointCloudViewer.vue'
 </script>
-
 <template>
-  <HelloWorld />
+  <ThePointCloudViewer />
 </template>
+
+<style >
+@import "tailwindcss";
+
+</style>
